@@ -12,7 +12,7 @@ GSoC 2026 @ Unikraft · 36 merged PRs across Unikraft · MCA student · Open to 
 **36 merged PRs across [Unikraft](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aijaidev+org%3Aunikraft)**
 - **GSoC 2026 @ Unikraft**: added Hyperlight microVM support to KraftKit: machine driver, unit and e2e tests on real KVM in CI, catalog examples and a base image. [Write-up](https://unikraft.org/blog/2026-06-19-unikraft-gsoc-hyperlight-platform) · [Work product](https://github.com/unikraft/gsoc/blob/staging/gsoc-2026/work-product/Jaidev-Singh-Add-KraftKit-Support-for-Hyperlight/Jaidev-Singh-Add-KraftKit-Support-for-Hyperlight.md)
 - **[KraftKit](https://github.com/unikraft/kraftkit/pulls?q=is%3Apr+is%3Amerged+author%3Aijaidev)**: 27 merged PRs: Kraftfile schema 0.7, `kraft set`/`unset`, riscv64 QEMU target, `-k|--kernel`, CLI path fixes.
-- **[catalog](https://github.com/unikraft/catalog/pulls?q=is%3Apr+is%3Amerged+author%3Aijaidev)** and **[docs](https://github.com/unikraft/docs/pulls?q=is%3Apr+is%3Amerged+author%3Aijaidev)**: 8 merged PRs, including Hyperlight examples and docs.
+- **[Unikraft catalog](https://github.com/unikraft/catalog/pulls?q=is%3Apr+is%3Amerged+author%3Aijaidev)** and **[docs](https://github.com/unikraft/docs/pulls?q=is%3Apr+is%3Amerged+author%3Aijaidev)**: 8 merged PRs, including Hyperlight examples and docs.
 - **[e2e](https://github.com/e2e-inc/e2e/pulls?q=is%3Apr+is%3Amerged+author%3Aijaidev)**: 2 merged PRs: HTTP method matching for `route` and `waitForResponse`, and an install fix for the examples.
 
 ## Also built
